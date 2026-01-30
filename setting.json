@@ -1,0 +1,23 @@
+{
+    "login_user": "bit",
+    "login_password": "pass",
+    "first_virtual_currency": {
+        "name": "BT1",
+        "rate": "1.5",
+        "logo": "images\/ico_virtual_first.svg",
+        "init_time": "2023-01-21T10:56",
+        "target_time": "2023-01-31T08:00",
+        "change_flag": "+",
+        "change_percent": "200"
+    },
+    "second_virtual_currency": {
+        "name": "VC2",
+        "logo": "images\/ico_virtual_second.svg",
+        "rate": "13210",
+        "init_time": "2022-12-01T11:56",
+        "target_time": "2022-12-31T00:56",
+        "change_flag": "-",
+        "change_percent": "1"
+    },
+    "title": "BINANCEX"
+}

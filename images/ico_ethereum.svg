@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 24.0.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="レイヤー_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px"
+	 y="0px" viewBox="0 0 70 70" style="enable-background:new 0 0 70 70;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#FFFFFF;}
+	.st1{fill:none;}
+	.st2{fill:#8C8C8C;}
+	.st3{fill:#343434;}
+	.st4{fill:#151515;}
+	.st5{fill:#393939;}
+</style>
+<path class="st0" d="M35,69c18.8,0,34-15.2,34-34S53.8,1,35,1S1,16.2,1,35S16.2,69,35,69z"/>
+<title>ico_ethereum</title>
+<circle class="st1" cx="35" cy="35" r="35"/>
+<path class="st2" d="M35,1c18.8,0,34,15.2,34,34S53.8,69,35,69S1,53.8,1,35C1,16.2,16.2,1,35,1 M35,0C15.7,0,0,15.7,0,35
+	s15.7,35,35,35s35-15.7,35-35S54.3,0,35,0z"/>
+<path class="st3" d="M34,15.3L44.3,34L34,28.9V15.3z"/>
+<path class="st4" d="M34,29.8l10.3,4.5L34,40.2V29.8z"/>
+<path class="st3" d="M34,43L44.3,36L34,52.6V43z"/>
+<path class="st2" d="M34,43L23.6,36L34,52.6V43z"/>
+<path class="st5" d="M34,29.8l-10.3,4.5L34,40.2V29.8z"/>
+<path class="st2" d="M34,15.3L23.6,34L34,28.9V15.3z"/>
+</svg>
